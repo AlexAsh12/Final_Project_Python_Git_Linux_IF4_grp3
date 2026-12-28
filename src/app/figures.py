@@ -57,11 +57,7 @@ def build_comparison_figure(
         ordered_tickers = list(df.columns)
 
     is_base_100 = metric == "base_100"
-    title = (
-        "Relative performance — Base 100"
-        if is_base_100
-        else "Daily returns (%)"
-    )
+    title = "Relative performance — Base 100" if is_base_100 else "Daily returns (%)"
     y_title = "Index (base 100 = start date)" if is_base_100 else "Daily return (%)"
     hover_unit = " pts" if is_base_100 else " %"
 

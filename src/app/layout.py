@@ -54,22 +54,38 @@ def build_kpi_cards(snapshot: dict[str, Any] | None) -> html.Div:
             if ticker == benchmark
             else f"{rel_pp:+.2f} pp vs {benchmark}"
         )
-        rel_color = "#4b5563" if ticker == benchmark else ("#059669" if rel_pp >= 0 else "#dc2626")
+        rel_color = (
+            "#4b5563"
+            if ticker == benchmark
+            else ("#059669" if rel_pp >= 0 else "#dc2626")
+        )
 
         cards.append(
             html.Div(
                 [
                     html.Div(
                         label,
-                        style={"fontSize": "13px", "color": "#4b5563", "marginBottom": "6px"},
+                        style={
+                            "fontSize": "13px",
+                            "color": "#4b5563",
+                            "marginBottom": "6px",
+                        },
                     ),
                     html.Div(
                         f"{total_ret:+.2f} %",
-                        style={"fontSize": "26px", "fontWeight": "700", "color": "#111827"},
+                        style={
+                            "fontSize": "26px",
+                            "fontWeight": "700",
+                            "color": "#111827",
+                        },
                     ),
                     html.Div(
                         rel_text,
-                        style={"fontSize": "13px", "fontWeight": "600", "color": rel_color},
+                        style={
+                            "fontSize": "13px",
+                            "fontWeight": "600",
+                            "color": rel_color,
+                        },
                     ),
                 ],
                 style={
@@ -86,7 +102,12 @@ def build_kpi_cards(snapshot: dict[str, Any] | None) -> html.Div:
     return html.Div(
         cards,
         id="kpi-container",
-        style={"display": "flex", "flexWrap": "wrap", "gap": "14px", "marginBottom": "18px"},
+        style={
+            "display": "flex",
+            "flexWrap": "wrap",
+            "gap": "14px",
+            "marginBottom": "18px",
+        },
     )
 
 
@@ -141,7 +162,9 @@ def build_layout(
     error_message: str | None = None,
 ) -> html.Div:
     if error_message or not snapshot:
-        return build_error_state(error_message or "No snapshot was provided to the dashboard.")
+        return build_error_state(
+            error_message or "No snapshot was provided to the dashboard."
+        )
 
     source = str(snapshot.get("source", "unknown"))
     start = snapshot.get("start", "?")
@@ -164,7 +187,11 @@ def build_layout(
                                 f"Period: {start} → {end} · Frequency: {frequency} "
                                 f"· Common dates: {n_dates} · Adjusted close",
                                 id="metadata-line",
-                                style={"margin": 0, "color": "#4b5563", "fontSize": "14px"},
+                                style={
+                                    "margin": 0,
+                                    "color": "#4b5563",
+                                    "fontSize": "14px",
+                                },
                             ),
                         ]
                     ),

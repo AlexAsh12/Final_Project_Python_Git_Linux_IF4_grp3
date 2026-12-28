@@ -63,11 +63,8 @@ def _build_default_app() -> Dash:
     return create_app(snapshot=snapshot, error_message=error)
 
 
-app = _build_default_app()
-server = app.server
-
-
 if __name__ == "__main__":
+    app = _build_default_app()
     host = os.environ.get("HOST", "127.0.0.1")
     port = int(os.environ.get("PORT", "8050"))
     app.run(host=host, port=port, debug=False)
