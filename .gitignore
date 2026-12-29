@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# données téléchargées par scripts/fetch_data.sh (data/sample/ reste versionné)
+data/prices.csv
+
+# secrets et fichiers locaux
+.env
+.vscode/
+.idea/
+.DS_Store
