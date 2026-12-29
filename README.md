@@ -93,7 +93,7 @@ pas Yahoo.
 |---|---|---|---|
 | Alexandre ([@AlexAsh12](https://github.com/AlexAsh12)) | Lead du dépôt | [16][p16], [23][p23] | [5][p5], [6][p6], [7][p7], [8][p8] |
 | Rémi ([@Remi2Vini](https://github.com/Remi2Vini)) | Données | [10][p10], [12][p12], [14][p14] | [16][p16] |
-| Raphaël ([@wh1t3r0s3-12](https://github.com/wh1t3r0s3-12)) | Analytics | [1][p1], [2][p2], [3][p3], [4][p4] | à compléter |
+| Raphaël ([@wh1t3r0s3-12](https://github.com/wh1t3r0s3-12)) | Analytics | [1][p1], [2][p2], [3][p3], [4][p4] | [10][p10], [12][p12], [14][p14] |
 | Thibaud ([@Lokaatme](https://github.com/Lokaatme)) | Dashboard et CI | [5][p5], [6][p6], [7][p7], [8][p8] | [1][p1], [2][p2], [3][p3], [4][p4] |
 
 [p1]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/pull/1

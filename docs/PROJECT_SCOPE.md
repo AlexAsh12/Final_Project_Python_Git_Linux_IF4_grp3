@@ -100,10 +100,10 @@ Chaque tâche suit le parcours Issue → branche → PR → revue → merge.
 | Univers et source Yahoo | trois séries sur un an au format du contrat 1 | Rémi | Raphaël | [Issue 9][i9], [PR 10][p10] |
 | Données hors ligne et qualité | `sample` marche sans réseau ; doublons, NaN et dates manquantes testés | Rémi | Raphaël | [Issue 11][i11], [PR 12][p12] |
 | Script de téléchargement | un CSV d'un an est créé dans `data/` | Rémi | Raphaël | [Issue 13][i13], [PR 14][p14] |
-| Alignement, rendements, base 100 | dates communes seulement, base 100 qui démarre à 100 | Raphaël | Thibaud | [PR 1][p1] |
-| Comparaison et snapshot | dictionnaire conforme au contrat 2 | Raphaël | Thibaud | [PR 2][p2] |
-| Indicateurs de risque (bonus) | trois indicateurs testés | Raphaël | Thibaud | [PR 3][p3] |
-| Documentation analytics | formules, hypothèses et limites décrites | Raphaël | Thibaud | [PR 4][p4] |
+| Alignement, rendements, base 100 | dates communes seulement, base 100 qui démarre à 100 | Raphaël | Thibaud | [Issue 24][i24], [PR 1][p1] |
+| Comparaison et snapshot | dictionnaire conforme au contrat 2 | Raphaël | Thibaud | [Issue 25][i25], [PR 2][p2] |
+| Indicateurs de risque (bonus) | trois indicateurs testés | Raphaël | Thibaud | [Issue 26][i26], [PR 3][p3] |
+| Documentation analytics | formules, hypothèses et limites décrites | Raphaël | Thibaud | [Issue 25][i25], [PR 4][p4] |
 | Mise en page et graphique | trois courbes, période, source et unités affichées | Thibaud | Alexandre | [Issue 18][i18], [PR 5][p5] |
 | KPI, interaction et erreurs | un contrôle au moins, message si données absentes | Thibaud | Alexandre | [Issue 19][i19], [PR 7][p7] |
 | Release automatique | tag SemVer après un merge dans `main` | Thibaud | Alexandre | [Issue 20][i20], [PR 8][p8] |
@@ -157,3 +157,6 @@ conseil en investissement.
 [i22]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/issues/22
 [p16]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/pull/16
 [p23]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/pull/23
+[i24]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/issues/24
+[i25]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/issues/25
+[i26]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/issues/26
