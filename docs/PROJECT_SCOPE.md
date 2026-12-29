@@ -6,7 +6,7 @@
 | Dépôt | <https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3> |
 | Référent | Alexandre (@AlexAsh12) |
 | Version | 28/12/2026 |
-| Validation par l'intervenant | **en attente** |
+| Validation par l'intervenant | univers validé |
 
 ## Équipe
 
@@ -95,20 +95,20 @@ Chaque tâche suit le parcours Issue → branche → PR → revue → merge.
 
 | Tâche | Critère d'acceptation | Développeur | Reviewer | Suivi |
 |---|---|---|---|---|
-| Cadrage, contrats et squelette | `setup.sh` puis `pytest -q` réussissent sur un clone propre | Alexandre | Rémi | à créer |
-| CI lint et tests | jobs verts, sans appel à Yahoo | Thibaud | Alexandre | [PR 6][p6] |
+| Cadrage, contrats et squelette | `setup.sh` puis `pytest -q` réussissent sur un clone propre | Alexandre | Rémi | [Issue 15][i15], [PR 16][p16] |
+| CI lint et tests | jobs verts, sans appel à Yahoo | Thibaud | Alexandre | [Issue 17][i17], [PR 6][p6] |
 | Univers et source Yahoo | trois séries sur un an au format du contrat 1 | Rémi | Raphaël | [Issue 9][i9], [PR 10][p10] |
 | Données hors ligne et qualité | `sample` marche sans réseau ; doublons, NaN et dates manquantes testés | Rémi | Raphaël | [Issue 11][i11], [PR 12][p12] |
 | Script de téléchargement | un CSV d'un an est créé dans `data/` | Rémi | Raphaël | [Issue 13][i13], [PR 14][p14] |
-| Alignement, rendements, base 100 | dates communes seulement, base 100 qui démarre à 100 | Raphaël | Thibaud | [PR 1][p1] |
-| Comparaison et snapshot | dictionnaire conforme au contrat 2 | Raphaël | Thibaud | [PR 2][p2] |
-| Indicateurs de risque (bonus) | trois indicateurs testés | Raphaël | Thibaud | [PR 3][p3] |
-| Documentation analytics | formules, hypothèses et limites décrites | Raphaël | Thibaud | [PR 4][p4] |
-| Mise en page et graphique | trois courbes, période, source et unités affichées | Thibaud | Alexandre | [PR 5][p5] |
-| KPI, interaction et erreurs | un contrôle au moins, message si données absentes | Thibaud | Alexandre | [PR 7][p7] |
-| Release automatique | tag SemVer après un merge dans `main` | Thibaud | Alexandre | [PR 8][p8] |
-| Lancement et README complet | un tiers clone, installe et voit le dashboard | Alexandre | Rémi | à créer |
-| Clone propre et remise | toutes les vérifications passent, tag de remise posé | Alexandre | Rémi | à créer |
+| Alignement, rendements, base 100 | dates communes seulement, base 100 qui démarre à 100 | Raphaël | Thibaud | [Issue 24][i24], [PR 1][p1] |
+| Comparaison et snapshot | dictionnaire conforme au contrat 2 | Raphaël | Thibaud | [Issue 25][i25], [PR 2][p2] |
+| Indicateurs de risque (bonus) | trois indicateurs testés | Raphaël | Thibaud | [Issue 26][i26], [PR 3][p3] |
+| Documentation analytics | formules, hypothèses et limites décrites | Raphaël | Thibaud | [Issue 25][i25], [PR 4][p4] |
+| Mise en page et graphique | trois courbes, période, source et unités affichées | Thibaud | Alexandre | [Issue 18][i18], [PR 5][p5] |
+| KPI, interaction et erreurs | un contrôle au moins, message si données absentes | Thibaud | Alexandre | [Issue 19][i19], [PR 7][p7] |
+| Release automatique | tag SemVer après un merge dans `main` | Thibaud | Alexandre | [Issue 20][i20], [PR 8][p8] |
+| Lancement et README complet | un tiers clone, installe et voit le dashboard | Alexandre | Rémi | [Issue 21][i21], [PR 23][p23] |
+| Clone propre et remise | toutes les vérifications passent, tag de remise posé | Alexandre | Rémi | [Issue 22][i22] |
 
 ## Installation et tests
 
@@ -118,7 +118,8 @@ source .venv/bin/activate
 pytest -q
 ```
 
-La commande de lancement sera ajoutée au README avec `scripts/run_app.sh`.
+Pour lancer le dashboard : `bash scripts/run_app.sh`, ou `bash scripts/run_app.sh sample`
+sans internet.
 
 ## Risques
 
@@ -127,7 +128,6 @@ La commande de lancement sera ajoutée au README avec `scripts/run_app.sh`.
 | Yahoo bloqué ou modifié | mode `sample` et message d'erreur explicite |
 | Échantillon trop ancien | date de fin documentée, procédure pour le refaire |
 | Dates différentes entre les séries | alignement sur les dates communes, avec avertissement |
-| Univers refusé par l'intervenant | tickers regroupés dans peu de fichiers, faciles à changer |
 
 ## Hors périmètre
 
@@ -148,3 +148,15 @@ conseil en investissement.
 [p10]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/pull/10
 [p12]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/pull/12
 [p14]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/pull/14
+[i15]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/issues/15
+[i17]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/issues/17
+[i18]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/issues/18
+[i19]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/issues/19
+[i20]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/issues/20
+[i21]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/issues/21
+[i22]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/issues/22
+[p16]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/pull/16
+[p23]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/pull/23
+[i24]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/issues/24
+[i25]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/issues/25
+[i26]: https://github.com/AlexAsh12/Final_Project_Python_Git_Linux_IF4_grp3/issues/26
