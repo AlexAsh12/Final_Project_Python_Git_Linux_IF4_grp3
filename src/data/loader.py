@@ -1,6 +1,7 @@
 import pandas as pd
 
 from src.data.normalize import DataUnavailableError, nettoyer
+from src.data.sample_source import lire_sample
 from src.data.yahoo_source import telecharger
 
 
@@ -11,7 +12,7 @@ def load_prices(
     if source == "yahoo":
         tableau = telecharger(tickers, start, end)
     elif source == "sample":
-        raise DataUnavailableError("Données hors ligne pas encore disponibles")
+        tableau = lire_sample(tickers, start, end)
     else:
         raise ValueError(f"Source inconnue : {source}")
 
