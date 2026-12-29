@@ -1,0 +1,12 @@
+[tool.pytest.ini_options]
+# permet "from src.data..." sans installer le projet
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+# erreurs de syntaxe et d'exécution (E4, E7, E9, F) + ordre des imports (I)
+select = ["E4", "E7", "E9", "F", "I"]
